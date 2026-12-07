@@ -7,7 +7,7 @@
       "name": "TestosteroneCypionate",
       "dose": 100,
       "interval": 2,
-      "duration": 12,
+      "duration": 6,
       "startOffset": 0,
       "groupId": 0
     },
@@ -15,24 +15,40 @@
       "name": "BoldenoneUndecylenate",
       "dose": 30,
       "interval": 2,
-      "duration": 12,
+      "duration": 6,
       "startOffset": 0,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteroneCypionate",
+      "dose": 75,
+      "interval": 2,
+      "duration": 12,
+      "startOffset": 6,
+      "groupId": 0
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 20,
+      "interval": 2,
+      "duration": 12,
+      "startOffset": 6,
       "groupId": 0
     },
     {
       "name": "TestosteroneCypionate",
       "dose": 100,
       "interval": 3,
-      "duration": 30,
-      "startOffset": 12,
+      "duration": 24,
+      "startOffset": 18,
       "groupId": 0
     },
     {
       "name": "BoldenoneUndecylenate",
       "dose": 20,
       "interval": 3,
-      "duration": 30,
-      "startOffset": 12,
+      "duration": 24,
+      "startOffset": 18,
       "groupId": 0
     },
     {
