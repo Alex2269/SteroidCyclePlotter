@@ -55,8 +55,8 @@
       "name": "HCG",
       "dose": 0.25,
       "interval": 3,
-      "duration": 138,
-      "startOffset": 15,
+      "duration": 135,
+      "startOffset": 18,
       "groupId": 0
     },
     {
