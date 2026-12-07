@@ -1,0 +1,112 @@
+{
+  "startDate": "2027-06-01",
+  "combine": false,
+  "unitSwitch": true,
+  "compounds": [
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 100,
+      "interval": 2,
+      "duration": 12,
+      "startOffset": 0,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 50,
+      "interval": 2,
+      "duration": 12,
+      "startOffset": 0,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 125,
+      "interval": 3,
+      "duration": 6,
+      "startOffset": 12,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 30,
+      "interval": 3,
+      "duration": 6,
+      "startOffset": 12,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 150,
+      "interval": 3,
+      "duration": 108,
+      "startOffset": 18,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 40,
+      "interval": 3,
+      "duration": 108,
+      "startOffset": 18,
+      "groupId": 0
+    },
+    {
+      "name": "HCG",
+      "dose": 0.25,
+      "interval": 3,
+      "duration": 135,
+      "startOffset": 15,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "HCG",
+      "dose": 0.35,
+      "interval": 2,
+      "duration": 20,
+      "startOffset": 150,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 75,
+      "interval": 3,
+      "duration": 24,
+      "startOffset": 126,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "TestosteronePropionate",
+      "dose": 25,
+      "interval": 2,
+      "duration": 20,
+      "startOffset": 150,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "Tamoxifen",
+      "dose": 40,
+      "interval": 1,
+      "duration": 7,
+      "startOffset": 174,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    },
+    {
+      "name": "Tamoxifen",
+      "dose": 20,
+      "interval": 1,
+      "duration": 30,
+      "startOffset": 181,
+      "groupId": 0,
+      "timeOffsetHours": 0
+    }
+  ]
+}
