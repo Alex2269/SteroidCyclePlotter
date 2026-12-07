@@ -23,7 +23,7 @@
       "name": "HCG",
       "dose": 0.25,
       "interval": 3,
-      "duration": 78,
+      "duration": 138,
       "startOffset": 7,
       "groupId": 0
     },
@@ -79,15 +79,15 @@
       "name": "HCG",
       "dose": 0.4,
       "interval": 4,
-      "duration": 24,
-      "startOffset": 85,
+      "duration": 26,
+      "startOffset": 146,
       "groupId": 0
     },
     {
       "name": "TestosteroneEnanthate",
       "dose": 50,
       "interval": 3,
-      "duration": 18,
+      "duration": 9,
       "startOffset": 67,
       "groupId": 1
     },
@@ -95,32 +95,40 @@
       "name": "DrostanoloneEnanthate",
       "dose": 50,
       "interval": 3,
-      "duration": 18,
+      "duration": 9,
       "startOffset": 67,
       "groupId": 2
     },
     {
-      "name": "TestosteronePropionate",
-      "dose": 15,
-      "interval": 2,
-      "duration": 22,
-      "startOffset": 85,
+      "name": "TestosteroneCypionate",
+      "dose": 75,
+      "interval": 3,
+      "duration": 66,
+      "startOffset": 76,
       "groupId": 1
     },
     {
-      "name": "DrostanolonePropionate",
+      "name": "BoldenoneUndecylenate",
       "dose": 15,
+      "interval": 3,
+      "duration": 66,
+      "startOffset": 76,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteronePropionate",
+      "dose": 25,
       "interval": 2,
-      "duration": 22,
-      "startOffset": 85,
-      "groupId": 2
+      "duration": 26,
+      "startOffset": 146,
+      "groupId": 1
     },
     {
       "name": "Tamoxifen",
       "dose": 40,
       "interval": 1,
       "duration": 7,
-      "startOffset": 112,
+      "startOffset": 175,
       "groupId": 0
     },
     {
@@ -128,7 +136,7 @@
       "dose": 20,
       "interval": 1,
       "duration": 24,
-      "startOffset": 119,
+      "startOffset": 182,
       "groupId": 0
     }
   ]
