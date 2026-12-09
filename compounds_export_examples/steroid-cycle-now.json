@@ -86,34 +86,38 @@
     {
       "name": "TestosteroneEnanthate",
       "dose": 50,
-      "interval": 3,
-      "duration": 9,
-      "startOffset": 67,
-      "groupId": 1
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 66,
+      "groupId": 1,
+      "timeOffsetHours": 0
     },
     {
       "name": "DrostanoloneEnanthate",
       "dose": 50,
-      "interval": 3,
-      "duration": 9,
-      "startOffset": 67,
-      "groupId": 2
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 66,
+      "groupId": 2,
+      "timeOffsetHours": 0
     },
     {
-      "name": "TestosteroneCypionate",
-      "dose": 75,
+      "name": "TestosteroneEnanthate",
+      "dose": 100,
       "interval": 3,
       "duration": 66,
-      "startOffset": 76,
-      "groupId": 1
+      "startOffset": 73,
+      "groupId": 1,
+      "timeOffsetHours": 0
     },
     {
       "name": "BoldenoneUndecylenate",
-      "dose": 15,
+      "dose": 16.5,
       "interval": 3,
       "duration": 66,
-      "startOffset": 76,
-      "groupId": 0
+      "startOffset": 73,
+      "groupId": 0,
+      "timeOffsetHours": 0
     },
     {
       "name": "TestosteronePropionate",
@@ -138,6 +142,24 @@
       "duration": 24,
       "startOffset": 182,
       "groupId": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 100,
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 68,
+      "timeOffsetHours": 0,
+      "groupId": 1
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 50,
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 70,
+      "timeOffsetHours": 0,
+      "groupId": 1
     }
   ]
 }
