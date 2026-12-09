@@ -104,6 +104,22 @@
     {
       "name": "TestosteroneEnanthate",
       "dose": 100,
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 68,
+      "groupId": 1
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 50,
+      "interval": 1,
+      "duration": 1,
+      "startOffset": 70,
+      "groupId": 1
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 100,
       "interval": 3,
       "duration": 66,
       "startOffset": 73,
@@ -142,24 +158,6 @@
       "duration": 24,
       "startOffset": 182,
       "groupId": 0
-    },
-    {
-      "name": "TestosteroneEnanthate",
-      "dose": 100,
-      "interval": 1,
-      "duration": 1,
-      "startOffset": 68,
-      "timeOffsetHours": 0,
-      "groupId": 1
-    },
-    {
-      "name": "TestosteroneEnanthate",
-      "dose": 50,
-      "interval": 1,
-      "duration": 1,
-      "startOffset": 70,
-      "timeOffsetHours": 0,
-      "groupId": 1
     }
   ]
 }
