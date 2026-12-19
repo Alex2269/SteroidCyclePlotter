@@ -1,0 +1,87 @@
+{
+  "startDate": "2026-10-01",
+  "combine": false,
+  "unitSwitch": true,
+  "compounds": [
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 150,
+      "interval": 2,
+      "duration": 2,
+      "startOffset": 0,
+      "groupId": 1
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 50,
+      "interval": 2,
+      "duration": 2,
+      "startOffset": 0,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 75,
+      "interval": 2,
+      "duration": 8,
+      "startOffset": 2,
+      "groupId": 1
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 15,
+      "interval": 2,
+      "duration": 8,
+      "startOffset": 2,
+      "groupId": 0
+    },
+    {
+      "name": "HCG",
+      "dose": 0.25,
+      "interval": 3,
+      "duration": 132,
+      "startOffset": 10,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteroneEnanthate",
+      "dose": 100,
+      "interval": 3,
+      "duration": 132,
+      "startOffset": 10,
+      "groupId": 1
+    },
+    {
+      "name": "BoldenoneUndecylenate",
+      "dose": 12.5,
+      "interval": 3,
+      "duration": 132,
+      "startOffset": 10,
+      "groupId": 0
+    },
+    {
+      "name": "TestosteronePropionate",
+      "dose": 25,
+      "interval": 2,
+      "duration": 26,
+      "startOffset": 146,
+      "groupId": 1
+    },
+    {
+      "name": "Tamoxifen",
+      "dose": 40,
+      "interval": 1,
+      "duration": 7,
+      "startOffset": 175,
+      "groupId": 0
+    },
+    {
+      "name": "Tamoxifen",
+      "dose": 20,
+      "interval": 1,
+      "duration": 24,
+      "startOffset": 182,
+      "groupId": 0
+    }
+  ]
+}
