@@ -12,14 +12,6 @@
       "groupId": 1
     },
     {
-      "name": "BoldenoneUndecylenate",
-      "dose": 50,
-      "interval": 2,
-      "duration": 2,
-      "startOffset": 0,
-      "groupId": 0
-    },
-    {
       "name": "TestosteroneEnanthate",
       "dose": 75,
       "interval": 2,
@@ -29,10 +21,10 @@
     },
     {
       "name": "BoldenoneUndecylenate",
-      "dose": 15,
+      "dose": 100,
       "interval": 2,
-      "duration": 8,
-      "startOffset": 2,
+      "duration": 1,
+      "startOffset": 5,
       "groupId": 0
     },
     {
